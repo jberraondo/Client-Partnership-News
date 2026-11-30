@@ -32540,13 +32540,17 @@
         "published_label": "Sat 28 Nov, 01:07",
         "summary": "BMW drives Australian PGA Championship partnership into 2028 Golf Australia Magazine",
         "id": "a33b1a1b3b8c",
-        "bullets": [],
+        "bullets": [
+          "BMW has extended its partnership with the PGA of Australia by two years, keeping naming rights to the BMW Australian PGA Championship through to the end of 2028. It continues as a Premier Partner, building on a five-year relationship.",
+          "The winner of this week's tournament at The Lakes Golf Club in Sydney will for the first time earn an exemption into the PGA Championship in the US in May. BMW also becomes a Major Partner of the Australian WPGA Championship and the Japan-Australasia Championship."
+        ],
         "triaged": true,
         "priority": 5,
         "is_article": true,
         "read_attempts": 1,
         "copy": "BMW has extended its partnership with the PGA of Australia for a further two years, retaining naming rights to the BMW Australian PGA Championship through to the end of 2028. - BMW extends its five-year partnership with the PGA of Australia, continuing as a Premier Partner into 2027 and 2028.\n\n- This week's winner of the BMW Australian PGA Championship at The Lakes Golf Club will, for the first time, earn an exemption into the PGA Championship major in the United States in May.",
-        "first_seen": "2026-11-28T17:13:19.849506+00:00"
+        "first_seen": "2026-11-28T17:13:19.849506+00:00",
+        "summary_status": "done"
       },
       {
         "section": "Golf",
