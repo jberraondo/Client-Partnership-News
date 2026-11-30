@@ -354,13 +354,17 @@
         "published_label": "Fri 27 Nov, 19:59",
         "summary": "British Cycling announce 2027 Lloyds National Mountain Bike Cross-Country and Downhill Series and Championships Calendars Bike Biz",
         "id": "54d23fa7daf2",
-        "bullets": [],
+        "bullets": [
+          "British Cycling has announced the 2027 calendars for the Lloyds National Mountain Bike Cross-Country and Downhill series, with five rounds of each plus a National Championships for both disciplines in July.",
+          "The cross-country rounds run across the country from April to June, while the downhill series visits Wales and Scotland between April and September."
+        ],
         "triaged": true,
         "priority": 5,
         "is_article": true,
         "read_attempts": 1,
         "copy": "British Cycling has unveiled the 2027 Lloyds National Mountain Bike Cross-Country and Lloyds National Mountain Bike Downhill series and championships calendars, with five rounds of each series and a National Championships for both disciplines in July, bringing riders and fans to the most scenic locations and all the mud to go with it.\n\nFive rounds of the cross-country series will be on offer, spanning the length and breadth of the country from April to June, culminating in a thrilling National Championships in July.",
-        "first_seen": "2026-11-28T17:13:19.849506+00:00"
+        "first_seen": "2026-11-28T17:13:19.849506+00:00",
+        "summary_status": "done"
       },
       {
         "section": "Competitor News",
@@ -484,13 +488,17 @@
         "published_label": "Fri 27 Nov, 12:13",
         "summary": "Standard Chartered and F1 ACADEMY Launch 'Drive Further' Financial Skills Initiative FF News",
         "id": "44af290c1f81",
-        "bullets": [],
+        "bullets": [
+          "Standard Chartered and F1 ACADEMY have launched 'Drive Further', a multi-year financial skills initiative for female drivers. It covers sponsorship acquisition, financial planning, budgeting and investment, and combines virtual modules with in-person workshops and personalised support.",
+          "Sessions have already run during 2026, including one led by Global Chief Investment Officer Steve Brice and a workshop at the United States Grand Prix in Austin. The programme will evolve with each new driver cohort, and the bank's Judy Hsu said it aims to help young drivers navigate the financial side of their careers."
+        ],
         "triaged": true,
         "priority": 7,
         "is_article": true,
         "read_attempts": 1,
         "copy": "Standard Chartered has partnered with F1 ACADEMY to launch ‘Drive Further,’ a multi-year financial literacy initiative for female racing drivers. By providing training in sponsorship, budgeting, and investment, the programme addresses the commercial complexities of professional motorsport, ensuring athletes possess the financial acumen required to manage their careers as effectively as their performance on the track.\n\nThe \"Drive Further\" initiative is a multi-year programme designed to equip female drivers with the practical financial and commercial skills necessary to sustain a career in professional motorsport. Developed in response to needs identified by the drivers themselves, the curriculum focuses on areas where young athletes often face significant pressure, including sponsorship acquisition, financial planning, budgeting, and investment strategies. The programme combines virtual learning modules with in-person workshops and personalised support, leveraging the banking and wealth management expertise of Standard Chartered.",
-        "first_seen": "2026-11-27T18:29:44.666070+00:00"
+        "first_seen": "2026-11-27T18:29:44.666070+00:00",
+        "summary_status": "done"
       },
       {
         "section": "Competitor News",
@@ -2269,7 +2277,9 @@
         "is_article": true,
         "read_attempts": 1,
         "copy": "To continue, please click the box below to let us know you're not a robot. Please make sure your browser supports JavaScript and cookies and that you are not blocking them from loading. For more information you can review our Terms of Service and Cookie Policy.\n\nFor inquiries related to this message please contact our support team and provide the reference ID below. Get the most important global markets news at your fingertips with a Bloomberg.com subscription.",
-        "first_seen": "2026-11-30T07:46:35.526404+00:00"
+        "first_seen": "2026-11-30T07:46:35.526404+00:00",
+        "summary_attempts": 1,
+        "summary_status": "unavailable"
       },
       {
         "section": "Wider Sports News",
@@ -2939,7 +2949,9 @@
         "priority": 6,
         "is_article": false,
         "copy": "",
-        "first_seen": "2026-11-29T17:12:44.668679+00:00"
+        "first_seen": "2026-11-29T17:12:44.668679+00:00",
+        "summary_attempts": 1,
+        "summary_status": "unavailable"
       },
       {
         "section": "Wider Sports News",
@@ -8960,13 +8972,17 @@
         "published_label": "Sun 29 Nov, 19:20",
         "summary": "France beat South Africa in an all-time classic to claim the inaugural Nations Championship title at Twickenham.",
         "id": "88b5df2f746d",
-        "bullets": [],
+        "bullets": [
+          "France won the inaugural Nations Championship with a 35-34 victory over South Africa at Twickenham, Theo Attissogbe scoring the decisive try in the 85th minute after Manie Libbok had put the Springboks 34-33 ahead. France had led 20-3 at half-time.",
+          "It is France's first global trophy. A second edition of the tournament is due in 2028. South Africa have lost three successive games for the first time since September 2021 and now turn their attention to the 2027 Rugby World Cup in Australia."
+        ],
         "triaged": true,
         "priority": 8,
         "is_article": true,
         "read_attempts": 1,
         "copy": "France were crowned the inaugural Nations Championship winners after claiming an extraordinary, see-sawing contest against two-time reigning world champions South Africa in an all-time classic at Twickenham.\n\nThe Six Nations champions were 17 points up at half-time, but appeared to have succumbed to a stirring Springbok rally with replacement Eben Etzebeth's charge-down forcing a late penalty with three minutes left.",
-        "first_seen": "2026-11-30T07:46:35.526404+00:00"
+        "first_seen": "2026-11-30T07:46:35.526404+00:00",
+        "summary_status": "done"
       },
       {
         "section": "Rugby",
@@ -10328,13 +10344,17 @@
         "published_label": "Sat 28 Nov, 17:38",
         "summary": "Samoa and China claim SVNS 3 titles in Dubai HSBC SVNS Series",
         "id": "fadc6a3b3f2b",
-        "bullets": [],
+        "bullets": [
+          "Samoa won the men's and China the women's SVNS 3 titles in Dubai. Samoa beat Canada 33-7 in the final, with Warren Solomona scoring a hat-trick and finishing with 13 tries. China beat Poland 33-15, with captain Dou Xinrong scoring her third hat-trick of the weekend.",
+          "Samoa, China, Hong Kong China and Poland all earned promotion to SVNS 2. That series will visit Nairobi, Montevideo and Sao Paulo early in 2027."
+        ],
         "triaged": true,
         "priority": 7,
         "is_article": true,
         "read_attempts": 1,
         "copy": "In the men’s competition, surprise package and stadium favourites Zimbabwe recorded a deserved and warmly received win over Italy, who ended the competition winless, while Chile dusted themselves down after a mauling in their opening match of the second day to end on a winning note at the expense of The Cheetahs.\n\nMeanwhile, pre-tournament women’s competition favourites China and Poland had barely put a foot wrong on day one - neither one tasting defeat to set-up up a showdown showdown in their final outings in Dubai.",
-        "first_seen": "2026-11-28T17:50:02.882295+00:00"
+        "first_seen": "2026-11-28T17:50:02.882295+00:00",
+        "summary_status": "done"
       },
       {
         "section": "Rugby",
@@ -19450,7 +19470,9 @@
         "priority": 7,
         "is_article": false,
         "copy": "",
-        "first_seen": "2026-11-30T07:46:35.526404+00:00"
+        "first_seen": "2026-11-30T07:46:35.526404+00:00",
+        "summary_attempts": 1,
+        "summary_status": "unavailable"
       },
       {
         "section": "Racket",
@@ -31319,13 +31341,17 @@
         "published_label": "Sun 29 Nov, 08:49",
         "summary": "Nicolai von Dellingshausen holds off a rally by Nicolai Hojgaard to win the Australian PGA Championship in Sydney.",
         "id": "94b65a55ee37",
-        "bullets": [],
+        "bullets": [
+          "Nicolai von Dellingshausen won the Australian PGA Championship in Sydney, the opening event of the 2027 DP World Tour season. He closed with a level-par 72 to finish on 16 under, two shots clear of Nicolai Hojgaard, Kiradech Aphibarnrat and Haydn Barron. It is his second Tour title.",
+          "Von Dellingshausen became the first German to win the event. The tournament is co-sanctioned with the PGA Tour of Australasia, and victory earns him a place in next year's US PGA Championship."
+        ],
         "triaged": true,
         "priority": 6,
         "is_article": true,
         "read_attempts": 1,
         "copy": "Nicolai von Dellingshausen held off a rally by Nicolai Hojgaard to win the Australian PGA Championship in Sydney. The 33-year-old sealed his second title on the DP World Tour in the opening tournament of the 2027 season.\n\nVon Dellingshausen, who had a three-shot overnight lead, parred his way to the turn before having two bogeys and two birdies on the back nine to card a level-par 72 in his fourth round, finishing on 16 under.",
-        "first_seen": "2026-11-29T17:12:44.668679+00:00"
+        "first_seen": "2026-11-29T17:12:44.668679+00:00",
+        "summary_status": "done"
       },
       {
         "section": "Golf",
