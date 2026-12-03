@@ -149,20 +149,23 @@ COMPETITOR_BANKS = [
 ]
 # The 33 brands above are the whole Competitor News list: nothing else counts.
 COMPETITOR_ALIASES = [a for _n, _t, aliases in COMPETITOR_BANKS for a in aliases]
-_SPORT = ('sport OR sports OR football OR soccer OR tennis OR golf OR rugby OR cricket OR NBA OR NFL OR MLS '
-          'OR Olympics OR cycling OR stadium OR F1 OR "Formula 1"')
-_ARTS = ('art OR arts OR exhibition OR gallery OR museum OR collection OR "Art Basel" OR Frieze OR festival '
-         'OR theatre OR orchestra OR opera OR ballet OR music OR culture')
-_DEAL = ('sponsorship OR sponsor OR partnership OR "official partner" OR "naming rights" OR "jersey patch" '
-         'OR "presenting partner" OR "title sponsor"')
-_NOISE = '-earnings -shares -stock -"price target" -dividend -"Lloyds Register" -"Chase Elliott"'
+# Keep this query SHORT. Tested 3 Dec 2026 across all 33 brands: adding a long list
+# of sport and arts words, or a run of exclusions (-earnings -shares -stock ...),
+# made Google ignore "when:2d" and send back stories weeks or months old, so fresh
+# deals (e.g. Visa renewing US Ski & Snowboard, 2 Dec) never came through.
+# Deal words only here; the headline check (EDITORIAL_GUIDE.md) then drops earnings,
+# share prices and anything that isn't sport or the arts.
+_DEAL = ('sponsorship OR sponsor OR partnership OR partner OR "naming rights" OR renews OR extends '
+         'OR ambassador')
 for _name, _terms, _aliases in COMPETITOR_BANKS:
     SOURCES.append({
         "section": "Competitor News",
         "name": f"{_name} search",
         "kind": "gnews",
         "wide": True,
-        "max": 8,
+        # Raised from 8. Results are sorted newest first before this cap (scrape.py),
+        # and the deal-only query brings more non-sport headlines for the checker to drop.
+        "max": 40,
         "title_filter": _aliases,
-        "query": f"({_terms}) ({_SPORT} OR {_ARTS} OR {_DEAL}) {_NOISE} when:2d",
+        "query": f"({_terms}) ({_DEAL}) when:2d",
     })

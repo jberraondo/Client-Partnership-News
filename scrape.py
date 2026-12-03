@@ -285,9 +285,11 @@ def collect_from_source(src: dict) -> list[dict]:
             "published_label": published.strftime("%a %d %b, %H:%M") if published else "",
             "summary": clean_text(entry.get("summary", "")),  # short feed snippet
         })
-        if len(stories) >= src.get("max", MAX_PER_SOURCE):
-            break
-    return stories
+    # Cap AFTER sorting newest first. Google News ranks by relevance, not date, so
+    # older high-ranking pages (e.g. a big Visa deal from months ago) used to fill
+    # the cap and push out a fresh story further down the list. Undated items go last.
+    stories.sort(key=lambda s: s["published"] or "", reverse=True)
+    return stories[:src.get("max", MAX_PER_SOURCE)]
 
 
 def main():
