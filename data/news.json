@@ -2076,13 +2076,17 @@
         "published_label": "Thu 10 Dec, 11:09",
         "summary": "SailGP hails ‘most commercially successful’ season, viewership up to 245m Sportcal",
         "id": "8f8d05dcbde6",
-        "bullets": [],
+        "bullets": [
+          "SailGP reported record figures for its 2026 season, with dedicated broadcast viewership up 14% year on year to 245 million across 13 events, averaging 19 million per event. The Perth Sail Grand Prix set a single-event record of 23.6 million viewers.",
+          "More than 156,000 spectators attended, up 39%, and the series expects commercial revenue to rise by over 20% after signing partners including American Express, MassMutual and Red Bull. The sale of the UAE SailGP Team completed a 14th-team franchise line-up; the 2027 season opens in Hong Kong on 23 and 24 January."
+        ],
         "triaged": true,
         "priority": 4,
         "is_article": true,
         "read_attempts": 1,
         "copy": "SailGP, the international sailing series, has reported record audience and commercial performance for its 2026 season, with broadcast viewership reaching almost 250 million across a 13-event global calendar.\n\nThe series saw a surge in dedicated broadcast viewership to 245 million, a 14% year-on-year increase, while average viewership reached 19 million per event. Combine business intelligence and editorial excellence to reach engaged professionals across 36 leading media platforms.",
-        "first_seen": "2026-12-11T02:02:53.020707+00:00"
+        "first_seen": "2026-12-11T02:02:53.020707+00:00",
+        "summary_status": "done"
       },
       {
         "section": "Wider Sports News",
@@ -7644,13 +7648,17 @@
         "published_label": "Thu 10 Dec, 15:31",
         "summary": "Wales wing Louis Rees-Zammit should be fit for the Six Nations but is unlikely to play for Bristol before then with a knee injury.",
         "id": "2325a4f6be1c",
-        "bullets": [],
+        "bullets": [
+          "Wales wing Louis Rees-Zammit should be fit for the Six Nations but is unlikely to play for Bristol before then after a knee sprain, according to Bears director of rugby Pat Lam. He scored two tries against Bath last Friday before going off at half-time.",
+          "Bristol face seven games in seven weeks, starting with Munster in the Champions Cup on Saturday. Prop Max Lahiff, who has not played since September, will also be out until the spring after further foot surgery."
+        ],
         "triaged": true,
         "priority": 4,
         "is_article": true,
         "read_attempts": 1,
         "copy": "Wales wing Louis Rees-Zammit should be fit for the Six Nations but is unlikely to play for Bristol until then after suffering a knee injury, says Bears director of rugby Pat Lam.\n\nRees-Zammit scored two tries for Bristol in their win over Bath last Friday - taking his tally to nine tries for club and country so far this season - before being replaced at half-time with the injury.",
-        "first_seen": "2026-12-11T02:02:53.020707+00:00"
+        "first_seen": "2026-12-11T02:02:53.020707+00:00",
+        "summary_status": "done"
       },
       {
         "section": "Rugby",
@@ -16713,7 +16721,9 @@
         "is_article": true,
         "read_attempts": 2,
         "copy": "",
-        "first_seen": "2026-12-11T02:02:53.020707+00:00"
+        "first_seen": "2026-12-11T02:02:53.020707+00:00",
+        "summary_attempts": 1,
+        "summary_status": "unavailable"
       },
       {
         "section": "Racket",
@@ -28595,13 +28605,17 @@
         "published_label": "Thu 10 Dec, 15:01",
         "summary": "Jon Rahm is back playing full-time on the DP World Tour in 2027 and he's revealed he'll tee it up in the Hero Dubai Desert Classic in January",
         "id": "10f526ef1609",
-        "bullets": [],
+        "bullets": [
+          "Jon Rahm is set to return to a full-time DP World Tour schedule in 2027, likely starting at the Hero Dubai Desert Classic at Emirates Golf Club in January. He closed 2026 by winning the Abu Dhabi Championship, his first DP World Tour victory in almost four years.",
+          "Rahm said he has unfinished business in Dubai and wants to play well early in a Ryder Cup year. Rory McIlroy, Viktor Hovland and Ryan Fox are already in the field, and Bryson DeChambeau is a strong possibility."
+        ],
         "triaged": true,
         "priority": 6,
         "is_article": true,
         "read_attempts": 1,
         "copy": "It's a big year for Jon Rahm in 2027 as he returns to a full-time schedule on the DP World Tour, which looks to be starting in January at the Hero Dubai Desert Classic. The Spaniard closed the year in tremendous fashion by winning the Abu Dhabi Championship - his first tournament victory on the DP World Tour for almost four years.\n\nIt came directly after the collapse of LIV Golf, with Rahm admitting all the uncertainty over the tour's future had taken its toll on him mentally. Now with a clear mind, Rahm is focused on getting back challenging for Majors and starring on the DP World Tour next year.",
-        "first_seen": "2026-12-11T02:02:53.020707+00:00"
+        "first_seen": "2026-12-11T02:02:53.020707+00:00",
+        "summary_status": "done"
       },
       {
         "section": "Golf",
