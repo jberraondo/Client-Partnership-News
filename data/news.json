@@ -2514,13 +2514,17 @@
         "published_label": "Tue 15 Dec, 15:49",
         "summary": "Joshua’s win over Fury delivers 21m viewers for Netflix Sportcal",
         "id": "2248c9534483",
-        "bullets": [],
+        "bullets": [
+          "Anthony Joshua's majority-decision win over Tyson Fury at Principality Stadium, Cardiff, drew an estimated average global audience of 21 million on Netflix. Netflix says the fight, held on 11 December before 75,000 spectators, made Joshua a three-time heavyweight world champion.",
+          "Netflix claims 7.6 million UK viewers, the highest for a fight this century, ahead of Amir Khan v Graham Earl on ITV in 2007 (7 million). The audience was below Joshua v Jake Paul (33 million) and Canelo Alvarez v Terence Crawford (41.5 million)."
+        ],
         "triaged": true,
         "priority": 5,
         "is_article": true,
         "read_attempts": 1,
         "copy": "Anthony Joshua’s victory over Tyson Fury in the long-awaited, all-British heavyweight boxing clash attracted over 20 million viewers on major streaming platform Netflix. The first meeting between the pair, which took place at the Principality Stadium in Cardiff, Wales, on December 11 (early hours of December 12 for UK viewers), delivered an estimated average audience of 21 million viewers globally.\n\nCombine business intelligence and editorial excellence to reach engaged professionals across 36 leading media platforms. Netflix claims it drew the highest average audience in the UK for a fight in the 21st century with over 7.6 million viewers.",
-        "first_seen": "2026-12-16T03:58:15.714249+00:00"
+        "first_seen": "2026-12-16T03:58:15.714249+00:00",
+        "summary_status": "done"
       },
       {
         "section": "Wider Sports News",
@@ -7692,7 +7696,9 @@
         "priority": 9,
         "is_article": false,
         "copy": "",
-        "first_seen": "2026-12-16T03:58:15.714249+00:00"
+        "first_seen": "2026-12-16T03:58:15.714249+00:00",
+        "summary_attempts": 1,
+        "summary_status": "unavailable"
       },
       {
         "section": "Rugby",
@@ -16204,13 +16210,17 @@
         "published_label": "Wed 16 Dec, 06:02",
         "summary": "A former Croatian tennis chief helped a criminal network manipulate matches by allocating wildcards and arranging tournament schedules.",
         "id": "0d0e86db406e",
-        "bullets": [],
+        "bullets": [
+          "Former Croatian Tennis Federation chief executive Vladimir Jovanoski was banned for 18 years for match-fixing. The International Tennis Integrity Agency found he knowingly gave wildcards at an August 2023 tournament to players involved in the fixing. He was fined $40,000, of which $30,000 is suspended.",
+          "Former player Marino Jakic received a five-year, three-month ban after admitting to fixing one Osijek match for 3,500 euros. Both men accepted the sanctions and waived a hearing. Croatian Tennis Association president Zdravko Maric said the case hurts the sport's reputation."
+        ],
         "triaged": true,
         "priority": 5,
         "is_article": true,
         "read_attempts": 1,
         "copy": "A former chief executive of the Croatian Tennis Federation has been banned for 18 years for match-fixing - after he knowingly allocated wildcards at a tournament to facilitate corruption.\n\nVladimir Jovanoski played a central role in organising a World Tennis (formerly ITF) tournament in August 2023, despite knowing a criminal network was corrupting the event with his assistance.",
-        "first_seen": "2026-12-16T07:46:34.088193+00:00"
+        "first_seen": "2026-12-16T07:46:34.088193+00:00",
+        "summary_status": "done"
       },
       {
         "section": "Racket",
@@ -28411,13 +28421,17 @@
         "published_label": "Tue 15 Dec, 12:46",
         "summary": "Julian Perico becomes first Peruvian to make DP World Tour cut in Denmark DP World Tour",
         "id": "9468157c4f6a",
-        "bullets": [],
+        "bullets": [
+          "Julian Perico became the first Peruvian to make the cut at the Danish Golf Championship on his DP World Tour debut. He reached nine under after 36 holes at Great Northern, dropping just one shot. The 26-year-old is the tour's second Peruvian.",
+          "Perico is 33rd on the HotelPlanner Tour's Road to Mallorca, bidding to become Peru's first DP World Tour member. He has three top fives this year but five missed cuts in ten events. He told nobody but his mother he was playing in Denmark."
+        ],
         "triaged": true,
         "priority": 2,
         "is_article": true,
         "read_attempts": 1,
         "copy": "Julian Perico made history on his DP World Tour debut as he became the first Peruvian to make the cut at the Danish Golf Championship. The 26-year-old is the first player from Peru to start in a regular event and the second to play on golf's global tour after Luis Fernando Barco at the 2021 U.S. Open.\n\nThe HotelPlanner Tour regular is bidding to become Peru's first DP World Tour member after advancing to the Grand Final last season and currently sits 33rd on the Road to Mallorca.",
-        "first_seen": "2026-12-16T07:46:34.088193+00:00"
+        "first_seen": "2026-12-16T07:46:34.088193+00:00",
+        "summary_status": "done"
       },
       {
         "section": "Golf",
